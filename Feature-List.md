@@ -26,14 +26,8 @@ Minimum Viable Product for the Kick Turn website.
 ## 6. Profile Page
 - Users will have a profile page that displays their recent tours, location, and avalanche training level
 
-## 7. Submit Field Observation Form
--  A form with photo upload to submit field observations
-- Will include location, time/date, and description
 
-## 8. Field Observation Feed
-- A feed with recent field observations will be displayed
-
-## 9. Production README
+## 7. Production README
 - Brief explanation of what the app is and does
 - How to start a development environment
 - Technologies used
@@ -43,8 +37,15 @@ Minimum Viable Product for the Kick Turn website.
 - Discussion of both challenges faced and the way they were solved
 - Code snippets to highlight the best code
 
-## 9. Bonus -  Tour Debrief form
+## 8. Bonus - Submit Field Observation Form
+-  A form with photo upload to submit field observations
+- Will include location, time/date, and description
 
-## 10. Bonus - Weather API
+## 9. Bonus -Field Observation Feed
+- A feed with recent field observations will be displayed
 
-## 11. Bonus - Avalanche Forecast
+## 10. Bonus -  Tour Debrief form
+
+## 11. Bonus - Weather API
+
+## 12. Bonus - Avalanche Forecast
