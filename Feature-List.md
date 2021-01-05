@@ -14,7 +14,7 @@ Minimum Viable Product for the Kick Turn website.
 
 
 ## 4. Route Map
--  Allows users to upload gpx or click to make tour route
+-  Allows users to upload gpx (bonus-click to make tour route)
 -  Allows users to add points of interest (e.g. stop here to assess snow and determine plan)
 
 
