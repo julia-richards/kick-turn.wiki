@@ -1,1 +1,1 @@
-![](file:///Users/JuliaRichards/Desktop/Screen%20Shot%202021-01-05%20at%202.38.24%20PM.png)
+![](https://user-images.githubusercontent.com/43125443/103703650-2a9aa080-4f65-11eb-8352-d7c819c2b6e7.png)
