@@ -10,7 +10,7 @@ Minimum Viable Product for the Kick Turn website.
 - Users can't use certain features without logging in (creating a tour plan, creating a route, adding friends) logged out users can view the observations feed
 
 ## 3. Tour planning form
-- Fields
+- Fields: group check-in 
 
 
 ## 4. Route Map
