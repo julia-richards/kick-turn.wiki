@@ -14,7 +14,8 @@ Minimum Viable Product for the Kick Turn website.
 
 
 ## 4. Route Map
--  
+-  Allows users to upload gpx or click to make tour route
+-  Allows users to add points of interest (e.g. stop here to assess snow and determine plan)
 
 
 ## 5. Add friends to tour
@@ -25,10 +26,14 @@ Minimum Viable Product for the Kick Turn website.
 ## 6. Profile Page
 - Users will have a profile page that displays their recent tours, location, and avalanche training level
 
-## 7. Field Observation Feed
+## 7. Submit Field Observation Form
+-  A form with photo upload to submit field observations
+- Will include location, time/date, and description
+
+## 8. Field Observation Feed
 - A feed with recent field observations will be displayed
 
-## 8. Production README
+## 9. Production README
 - Brief explanation of what the app is and does
 - How to start a development environment
 - Technologies used
