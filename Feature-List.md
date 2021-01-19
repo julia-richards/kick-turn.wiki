@@ -10,12 +10,12 @@ Minimum Viable Product for the Kick Turn website.
 - Users can't use certain features without logging in (creating a tour plan, creating a route, adding friends) logged out users can view the observations feed
 
 ## 3. Tour planning form
-- Fields: group check-in 
+- Fields include standard assessment/planning areas.
 
 
 ## 4. Route Map
--  Allows users to upload gpx (bonus-click to make tour route)
--  Allows users to add points of interest (e.g. stop here to assess snow and determine plan)
+-  Allows users to click to make tour route (bonus upload gpx)
+-  Allows users to add points 
 
 
 ## 5. Add friends to tour
@@ -24,7 +24,7 @@ Minimum Viable Product for the Kick Turn website.
 
 
 ## 6. Profile Page
-- Users will have a profile page that displays their recent tours, location, and avalanche training level
+- Users will have a profile page that displays their tours, routes, and friends
 
 
 ## 7. Production README
